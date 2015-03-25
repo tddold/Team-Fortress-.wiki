@@ -2,8 +2,6 @@
 
 <h1 align="center">Welcome to the Team-Fortress- wiki!</h1>
 ---
-# Welcome to the Team-Fortress- wiki!
-
 
 ## Идеен проект
 
