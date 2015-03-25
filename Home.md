@@ -30,11 +30,10 @@
 
 
 5.	Допълнителни материали
-a.	Unity 2D Tutorial - RPG Video 16 (AutoSave.Door)
-b.	Programming a 2D Space Shooter Tutorial #15 - XNA - Health Bar
-c.	C# RPG Programming Tutorial 1 – може да се ползват тези уроци за да разкрасим нашата игра (Урок 8 – вижте как изглежда)
-d.	C# XNA - Урок № 2 Способы управление фигурой на экране
-e.	XNA: Работа со спрайтами
-f.	
+ * a.	Unity 2D Tutorial - RPG Video 16 (AutoSave.Door)
+ * b.	Programming a 2D Space Shooter Tutorial #15 - XNA - Health Bar
+ * c.	C# RPG Programming Tutorial 1 – може да се ползват тези уроци за да разкрасим нашата игра (Урок 8 – вижте как изглежда)
+ * d.	C# XNA - Урок № 2 Способы управление фигурой на экране
+ * e.	XNA: Работа со спрайтами	
 6.	Да се напиши документация.
 7.	…………………………….
