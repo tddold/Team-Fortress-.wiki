@@ -33,7 +33,7 @@
  * a.	[Unity 2D Tutorial - RPG Video 16 (AutoSave.Door)](https://www.youtube.com/watch?v=zaCa8Tw8q4g&index=23&list=PL_S_hCof18KzyQ2sl4AfjSvmo1ILCuywH)
  * b.	[Programming a 2D Space Shooter Tutorial #15 - XNA - Health Bar](https://www.youtube.com/watch?v=-BPv21KreIs)
  * c.	[C# RPG Programming Tutorial 1 – може да се ползват тези уроци за да разкрасим нашата игра (Урок 8 – вижте как изглежда)](https://www.youtube.com/watch?v=MGlqDkeRQd8&list=PL8YsBsQXUFy_M7SMfsR8AmkKJZ1Rk9Uk8)
- * d.	C# XNA - Урок № 2 Способы управление фигурой на экране
- * e.	XNA: Работа со спрайтами	
+ * d.	[C# XNA - Урок № 2 Способы управление фигурой на экране](https://www.youtube.com/watch?v=c8ZY4ANvHLI)
+ * e.	[XNA: Работа со спрайтами](https://www.youtube.com/watch?v=lpnK7lKnKug&list=PLbwKd-4nJe_DSCVodmKBlt6_Aq8z1ATLJ&index=3)
 6.	Да се напиши документация.
 7.	…………………………….
